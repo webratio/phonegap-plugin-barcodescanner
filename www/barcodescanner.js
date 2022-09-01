@@ -148,7 +148,7 @@ BarcodeScanner.prototype.scan = function (successCallback, errorCallback, config
             }
 
             exec(successCallback, errorCallback, 'BarcodeScanner', 'encode', [
-                {"type": type, "data": data, "options": options}
+                {"type": type, "data": data, "format": (options && options.format), "options": options}
             ]);
         };
 
