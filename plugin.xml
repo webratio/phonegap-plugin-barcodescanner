@@ -18,6 +18,10 @@
         <param name="ios-package" value="CDVBarcodeScanner"/>
       </feature>
     </config-file>
+    <config-file target="*-Info.plist" parent="NSCameraUsageDescription">
+      <string>$CAMERA_USAGE_DESCRIPTION</string>
+    </config-file>
+    <preference name="CAMERA_USAGE_DESCRIPTION" default="need camera access to take pictures"/>
     <resource-file src="src/ios/scannerOverlay.xib"/>
     <resource-file src="src/ios/CDVBarcodeScanner.bundle"/>
     <source-file src="src/ios/CDVBarcodeScanner.mm"/>
