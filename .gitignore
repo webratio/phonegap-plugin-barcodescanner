@@ -1,7 +1,6 @@
 .DS_Store
 bin/
 .classpath
-.project
 .idea
 *.iml
 local.properties
