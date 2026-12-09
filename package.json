@@ -49,9 +49,11 @@
   },
   "homepage": "https://github.com/phonegap/phonegap-plugin-barcodescanner#readme",
   "scripts": {
-    "test": "jasmine-node --color spec"
+    "test": "jasmine-node --color spec",
+    "prepack": "npx wr-license-checker"
   },
   "devDependencies": {
+    "@wrtools/license-checker": "^1.2.0",
     "jasmine-node": "1.14.5",
     "pluginpub": "^0.0.9"
   },
